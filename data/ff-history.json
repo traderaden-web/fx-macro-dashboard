@@ -1,7 +1,7 @@
 {
  "source": "ForexFactory (nfs.faireconomy.media/ff_calendar_thisweek.json)",
  "note": "Arsip event kalender FF per minggu (forecast & previous). Diperbarui otomatis oleh scripts/fetch-ff.mjs (GitHub Actions). Kolom actual TIDAK berasal dari file ini — selalu dari FRED.",
- "updated": "2026-12-01T08:02:09.959Z",
+ "updated": "2026-12-02T09:40:23.418Z",
  "weeks": [
   "2026-09-07",
   "2026-09-14",
@@ -663,6 +663,7 @@
   {"title":"ISM Manufacturing PMI","country":"USD","date":"2026-12-01T10:00:00-05:00","impact":"Medium","forecast":"55.0","previous":"55.5"},
   {"title":"ISM Manufacturing Prices","country":"USD","date":"2026-12-01T10:00:00-05:00","impact":"Low","forecast":"71.4","previous":"75.2"},
   {"title":"JOLTS Job Openings","country":"USD","date":"2026-12-01T10:00:00-05:00","impact":"Medium","forecast":"7.44M","previous":"7.52M"},
+  {"title":"RCM/TIPP Economic Optimism","country":"USD","date":"2026-12-01T10:02:00-05:00","impact":"Low","forecast":"49.3","previous":"48.5"},
   {"title":"RCM/TIPP Economic Optimism","country":"USD","date":"2026-12-01T10:10:00-05:00","impact":"Low","forecast":"49.3","previous":"48.5"},
   {"title":"GDP q/q","country":"AUD","date":"2026-12-01T19:30:00-05:00","impact":"High","forecast":"0.5%","previous":"0.4%"},
   {"title":"CPI m/m","country":"CHF","date":"2026-12-02T02:30:00-05:00","impact":"High","forecast":"-0.2%","previous":"0.2%"},
@@ -673,7 +674,7 @@
   {"title":"ADP Non-Farm Employment Change","country":"USD","date":"2026-12-02T08:15:00-05:00","impact":"Low","forecast":"80K","previous":"86K"},
   {"title":"ECB President Lagarde Speaks","country":"EUR","date":"2026-12-03T04:00:00-05:00","impact":"Medium","forecast":"","previous":""},
   {"title":"PPI m/m","country":"EUR","date":"2026-12-03T05:00:00-05:00","impact":"Low","forecast":"1.5%","previous":"2.5%"},
-  {"title":"Unemployment Claims","country":"USD","date":"2026-12-03T08:30:00-05:00","impact":"Low","forecast":"190K","previous":"189K"},
+  {"title":"Unemployment Claims","country":"USD","date":"2026-12-03T08:30:00-05:00","impact":"Low","forecast":"192K","previous":"189K"},
   {"title":"ISM Services PMI","country":"USD","date":"2026-12-03T10:00:00-05:00","impact":"Medium","forecast":"54.6","previous":"54.5"},
   {"title":"French Industrial Production m/m","country":"EUR","date":"2026-12-04T02:45:00-05:00","impact":"Low","forecast":"0.2%","previous":"-0.5%"},
   {"title":"Italian Retail Sales m/m","country":"EUR","date":"2026-12-04T05:00:00-05:00","impact":"Low","forecast":"0.1%","previous":"0.1%"},
@@ -681,7 +682,7 @@
   {"title":"Employment Change","country":"CAD","date":"2026-12-04T08:30:00-05:00","impact":"High","forecast":"19.2K","previous":"-4.7K"},
   {"title":"Unemployment Rate","country":"CAD","date":"2026-12-04T08:30:00-05:00","impact":"High","forecast":"6.7%","previous":"6.7%"},
   {"title":"Average Hourly Earnings m/m","country":"USD","date":"2026-12-04T08:30:00-05:00","impact":"High","forecast":"0.3%","previous":"0.4%"},
-  {"title":"Non-Farm Employment Change","country":"USD","date":"2026-12-04T08:30:00-05:00","impact":"High","forecast":"94K","previous":"165K"},
+  {"title":"Non-Farm Employment Change","country":"USD","date":"2026-12-04T08:30:00-05:00","impact":"High","forecast":"92K","previous":"165K"},
   {"title":"Unemployment Rate","country":"USD","date":"2026-12-04T08:30:00-05:00","impact":"High","forecast":"4.1%","previous":"4.1%"},
   {"title":"Prelim UoM Consumer Sentiment","country":"USD","date":"2026-12-04T10:00:00-05:00","impact":"Medium","forecast":"53.4","previous":"51.0"},
   {"title":"Prelim UoM Inflation Expectations","country":"USD","date":"2026-12-04T10:00:00-05:00","impact":"Medium","forecast":"","previous":"4.3%"}
