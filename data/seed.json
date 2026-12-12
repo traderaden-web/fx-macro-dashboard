@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T06:29:24.034Z",
+  "generated": "2026-12-12T06:46:33.524Z",
   "source": "FRED (fred.stlouisfed.org/graph/fredgraph.csv)",
   "ok": 28,
   "fail": 2,
@@ -10,7 +10,7 @@
       "fred": "PAYEMS",
       "mode": "monthly_change",
       "unit": "ribu",
-      "updated": "2026-12-12T06:29:16.715Z",
+      "updated": "2026-12-12T06:46:26.046Z",
       "last": {
         "date": "2026-11-01",
         "value": -6
@@ -551,7 +551,7 @@
       "fred": "UNRATE",
       "mode": "level",
       "unit": "%",
-      "updated": "2026-12-12T06:29:16.953Z",
+      "updated": "2026-12-12T06:46:26.268Z",
       "last": {
         "date": "2026-11-01",
         "value": 4
@@ -1092,7 +1092,7 @@
       "fred": "CPIAUCNS",
       "mode": "yoy_pct",
       "unit": "%",
-      "updated": "2026-12-12T06:29:17.435Z",
+      "updated": "2026-12-12T06:46:26.473Z",
       "last": {
         "date": "2026-11-01",
         "value": 3.68
@@ -1633,7 +1633,7 @@
       "fred": "CPILFENS",
       "mode": "yoy_pct",
       "unit": "%",
-      "updated": "2026-12-12T06:29:17.720Z",
+      "updated": "2026-12-12T06:46:26.680Z",
       "last": {
         "date": "2026-11-01",
         "value": 2.89
@@ -2174,7 +2174,7 @@
       "fred": "PPIFIS",
       "mode": "mom_pct",
       "unit": "%",
-      "updated": "2026-12-12T06:29:17.918Z",
+      "updated": "2026-12-12T06:46:26.898Z",
       "last": {
         "date": "2026-10-01",
         "value": 0.35
@@ -2715,7 +2715,7 @@
       "fred": "PCEPILFE",
       "mode": "mom_pct",
       "unit": "%",
-      "updated": "2026-12-12T06:29:18.141Z",
+      "updated": "2026-12-12T06:46:27.112Z",
       "last": {
         "date": "2026-10-01",
         "value": 0.29
@@ -3256,7 +3256,7 @@
       "fred": "CES0500000003",
       "mode": "mom_pct",
       "unit": "%",
-      "updated": "2026-12-12T06:29:18.350Z",
+      "updated": "2026-12-12T06:46:27.333Z",
       "last": {
         "date": "2026-11-01",
         "value": 0.21
@@ -3797,7 +3797,7 @@
       "fred": "DFEDTARU",
       "mode": "level_last",
       "unit": "%",
-      "updated": "2026-12-12T06:29:18.546Z",
+      "updated": "2026-12-12T06:46:27.558Z",
       "last": {
         "date": "2026-12-01",
         "value": 4.25
@@ -4338,7 +4338,7 @@
       "fred": "DGS10",
       "mode": "level",
       "unit": "%",
-      "updated": "2026-12-12T06:29:18.723Z",
+      "updated": "2026-12-12T06:46:27.761Z",
       "last": {
         "date": "2026-12-01",
         "value": 5.01
@@ -4879,7 +4879,7 @@
       "fred": "RSAFS",
       "mode": "mom_pct",
       "unit": "%",
-      "updated": "2026-12-12T06:29:18.907Z",
+      "updated": "2026-12-12T06:46:27.934Z",
       "last": {
         "date": "2026-10-01",
         "value": 0.21
@@ -5420,7 +5420,7 @@
       "fred": "UMCSENT",
       "mode": "level",
       "unit": "index",
-      "updated": "2026-12-12T06:29:19.173Z",
+      "updated": "2026-12-12T06:46:28.136Z",
       "last": {
         "date": "2026-10-01",
         "value": 48
@@ -5961,7 +5961,7 @@
       "fred": "INDPRO",
       "mode": "mom_pct",
       "unit": "%",
-      "updated": "2026-12-12T06:29:19.360Z",
+      "updated": "2026-12-12T06:46:28.389Z",
       "last": {
         "date": "2026-10-01",
         "value": -0.43
@@ -6502,7 +6502,7 @@
       "fred": "A191RL1Q225SBEA",
       "mode": "raw",
       "unit": "%",
-      "updated": "2026-12-12T06:29:19.410Z",
+      "updated": "2026-12-12T06:46:28.446Z",
       "last": {
         "date": "2026-07-01",
         "value": 4.3
@@ -7043,7 +7043,7 @@
       "fred": "CP0000EZ19M086NEST",
       "mode": "yoy_pct",
       "unit": "%",
-      "updated": "2026-12-12T06:29:19.578Z",
+      "updated": "2026-12-12T06:46:28.666Z",
       "last": {
         "date": "2026-10-01",
         "value": 4.01
@@ -7584,7 +7584,7 @@
       "fred": "LRHUTTTTEZM156S",
       "mode": "level",
       "unit": "%",
-      "updated": "2026-12-12T06:29:19.742Z",
+      "updated": "2026-12-12T06:46:28.868Z",
       "last": {
         "date": "2023-01-01",
         "value": 6.7
@@ -8081,7 +8081,7 @@
       "fred": "GBRCPIALLMINMEI",
       "mode": "yoy_pct",
       "unit": "%",
-      "updated": "2026-12-12T06:29:19.932Z",
+      "updated": "2026-12-12T06:46:29.116Z",
       "last": {
         "date": "2025-03-01",
         "value": 3.42
@@ -8622,7 +8622,7 @@
       "fred": "LRHUTTTTGBM156S",
       "mode": "level",
       "unit": "%",
-      "updated": "2026-12-12T06:29:20.733Z",
+      "updated": "2026-12-12T06:46:29.380Z",
       "last": {
         "date": "2026-07-01",
         "value": 4.7
@@ -9163,7 +9163,7 @@
       "fred": "JPNCPIALLMINMEI",
       "mode": "yoy_pct",
       "unit": "%",
-      "updated": "2026-12-12T06:29:21.052Z",
+      "updated": "2026-12-12T06:46:29.596Z",
       "last": {
         "date": "2021-06-01",
         "value": -0.4
@@ -9536,7 +9536,7 @@
       "fred": "DCOILWTICO",
       "mode": "level",
       "unit": "USD/barel",
-      "updated": "2026-12-12T06:29:21.375Z",
+      "updated": "2026-12-12T06:46:29.847Z",
       "last": {
         "date": "2026-12-01",
         "value": 85.29
@@ -10077,7 +10077,7 @@
       "fred": "VIXCLS",
       "mode": "level",
       "unit": "index",
-      "updated": "2026-12-12T06:29:21.577Z",
+      "updated": "2026-12-12T06:46:30.062Z",
       "last": {
         "date": "2026-12-01",
         "value": 21.18
@@ -10618,7 +10618,7 @@
       "fred": "DCOILBRENTEU",
       "mode": "level",
       "unit": "USD/barel",
-      "updated": "2026-12-12T06:29:21.793Z",
+      "updated": "2026-12-12T06:46:30.369Z",
       "last": {
         "date": "2026-12-01",
         "value": 98.84
@@ -11159,7 +11159,7 @@
       "fred": "DHHNGSP",
       "mode": "level",
       "unit": "USD/MMBtu",
-      "updated": "2026-12-12T06:29:22.021Z",
+      "updated": "2026-12-12T06:46:30.567Z",
       "last": {
         "date": "2026-12-01",
         "value": 2.88
@@ -11700,7 +11700,7 @@
       "fred": "PCOPPUSDM",
       "mode": "level",
       "unit": "USD/ton",
-      "updated": "2026-12-12T06:29:22.203Z",
+      "updated": "2026-12-12T06:46:30.793Z",
       "last": {
         "date": "2026-10-01",
         "value": 14507.97
@@ -12241,7 +12241,7 @@
       "fred": "ICSA",
       "mode": "raw",
       "unit": "orang",
-      "updated": "2026-12-12T06:29:22.410Z",
+      "updated": "2026-12-12T06:46:30.990Z",
       "last": {
         "date": "2026-12-05",
         "value": 193000
@@ -12782,7 +12782,7 @@
       "fred": "TCU",
       "mode": "level",
       "unit": "%",
-      "updated": "2026-12-12T06:29:22.590Z",
+      "updated": "2026-12-12T06:46:31.192Z",
       "last": {
         "date": "2026-10-01",
         "value": 76.76
@@ -13323,7 +13323,7 @@
       "fred": "CLVMNACSCAB1GQEA19",
       "mode": "yoy_pct",
       "unit": "%",
-      "updated": "2026-12-12T06:29:22.781Z",
+      "updated": "2026-12-12T06:46:31.404Z",
       "last": {
         "date": "2026-07-01",
         "value": 1.27
@@ -13828,7 +13828,7 @@
       "fred": "CHNCPIALLMINMEI",
       "mode": "yoy_pct",
       "unit": "%",
-      "updated": "2026-12-12T06:29:22.924Z",
+      "updated": "2026-12-12T06:46:31.606Z",
       "last": {
         "date": "2025-04-01",
         "value": -0.07
@@ -14424,7 +14424,7 @@
       "fred": "ADPMNUSNERSA",
       "mode": "monthly_change_k",
       "unit": "ribu",
-      "updated": "2026-12-12T06:29:23.797Z",
+      "updated": "2026-12-12T06:46:33.022Z",
       "last": {
         "date": "2026-11-01",
         "value": 76
