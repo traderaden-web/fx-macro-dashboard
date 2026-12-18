@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-18T03:00:11.787Z",
+  "generated": "2026-12-18T11:47:11.052Z",
   "source": "FRED (fred.stlouisfed.org/graph/fredgraph.csv)",
-  "ok": 28,
-  "fail": 2,
-  "kept": 2,
+  "ok": 0,
+  "fail": 30,
+  "kept": 30,
   "series": {
     "nfp": {
       "id": "nfp",
