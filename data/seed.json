@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-21T03:01:00.263Z",
+  "generated": "2026-12-21T13:43:47.772Z",
   "source": "FRED (fred.stlouisfed.org/graph/fredgraph.csv)",
-  "ok": 0,
-  "fail": 30,
-  "kept": 30,
+  "ok": 5,
+  "fail": 25,
+  "kept": 25,
   "series": {
     "nfp": {
       "id": "nfp",
@@ -2174,7 +2174,7 @@
       "fred": "PPIFIS",
       "mode": "mom_pct",
       "unit": "%",
-      "updated": "2026-12-18T02:59:59.781Z",
+      "updated": "2026-12-21T13:43:43.755Z",
       "last": {
         "date": "2026-11-01",
         "value": -0.13
@@ -2715,7 +2715,7 @@
       "fred": "PCEPILFE",
       "mode": "mom_pct",
       "unit": "%",
-      "updated": "2026-12-18T03:00:00.009Z",
+      "updated": "2026-12-21T13:43:44.077Z",
       "last": {
         "date": "2026-10-01",
         "value": 0.29
@@ -6502,7 +6502,7 @@
       "fred": "A191RL1Q225SBEA",
       "mode": "raw",
       "unit": "%",
-      "updated": "2026-12-18T03:00:05.605Z",
+      "updated": "2026-12-21T13:43:44.854Z",
       "last": {
         "date": "2026-07-01",
         "value": 4.3
@@ -8622,7 +8622,7 @@
       "fred": "LRHUTTTTGBM156S",
       "mode": "level",
       "unit": "%",
-      "updated": "2026-12-18T03:00:07.517Z",
+      "updated": "2026-12-21T13:43:45.411Z",
       "last": {
         "date": "2026-08-01",
         "value": 4.6
@@ -12782,7 +12782,7 @@
       "fred": "TCU",
       "mode": "level",
       "unit": "%",
-      "updated": "2026-12-18T03:00:10.020Z",
+      "updated": "2026-12-21T13:43:46.298Z",
       "last": {
         "date": "2026-11-01",
         "value": 76.69
