@@ -1,7 +1,7 @@
 {
  "source": "ForexFactory (nfs.faireconomy.media/ff_calendar_thisweek.json)",
  "note": "Arsip event kalender FF per minggu (forecast & previous). Diperbarui otomatis oleh scripts/fetch-ff.mjs (GitHub Actions). Kolom actual TIDAK berasal dari file ini — selalu dari FRED.",
- "updated": "2026-12-24T03:57:55.314Z",
+ "updated": "2026-12-24T12:54:52.760Z",
  "weeks": [
   "2026-09-07",
   "2026-09-14",
@@ -820,6 +820,7 @@
   {"title":"Unemployment Claims","country":"USD","date":"2026-12-23T08:30:00-05:00","impact":"Low","forecast":"190K","previous":"181K"},
   {"title":"SPPI y/y","country":"JPY","date":"2026-12-23T18:50:00-05:00","impact":"Low","forecast":"4.0%","previous":"4.2%"},
   {"title":"BOJ Gov Ueda Speaks","country":"JPY","date":"2026-12-23T20:05:00-05:00","impact":"High","forecast":"","previous":""},
+  {"title":"BOJ Gov Ueda Speaks","country":"JPY","date":"2026-12-23T22:44:00-05:00","impact":"High","forecast":"","previous":""},
   {"title":"BOJ Gov Ueda Speaks","country":"JPY","date":"2026-12-23T23:35:00-05:00","impact":"High","forecast":"","previous":""},
   {"title":"German Bank Holiday","country":"EUR","date":"2026-12-24T02:02:00-05:00","impact":"Holiday","forecast":"","previous":""},
   {"title":"Unemployment Claims","country":"USD","date":"2026-12-24T08:30:00-05:00","impact":"Low","forecast":"190K","previous":"181K"},
